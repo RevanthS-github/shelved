@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment files — NEVER commit these
+.env
+server/.env
+
+# Build output
+client/build/
+
+# Database file (for local sqlite fallback)
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
